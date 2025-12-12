@@ -1,0 +1,41 @@
+{
+  "name": "apitesting-playwright",
+  "version": "1.0.0",
+  "description": "API Testing with Playwright TypeScript and Cucumber",
+  "main": "index.js",
+  "cucumber": {
+    "require": [
+      "src/step-definitions/index.ts"
+    ],
+    "requireModule": [
+      "ts-node/register"
+    ],
+    "format": [
+      "progress-bar",
+      "json:reports/cucumber-report.json",
+      "html:reports/cucumber-report.html"
+    ]
+  },
+  "scripts": {
+    "test": "cucumber-js --require-module ts-node/register --require src/step-definitions/index.ts",
+    "test:login": "cucumber-js features/login.feature --require-module ts-node/register --require src/step-definitions/index.ts",
+    "test:all": "cucumber-js features/**/*.feature --require-module ts-node/register --require src/step-definitions/index.ts",
+    "test:report": "cucumber-js --format json:reports/cucumber-report.json --require-module ts-node/register --require src/step-definitions/index.ts",
+    "test:html": "cucumber-js --format html:reports/cucumber-report.html --require-module ts-node/register --require src/step-definitions/index.ts"
+  },
+  "keywords": ["playwright", "typescript", "cucumber", "api-testing"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@cucumber/cucumber": "^10.0.0",
+    "@cucumber/html-formatter": "^20.4.0",
+    "@playwright/test": "^1.40.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
+

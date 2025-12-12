@@ -1,0 +1,11 @@
+{
+  "features": [
+    "features/**/*.feature"
+  ],
+  "glue": [
+    "src/step-definitions"
+  ],
+  "stepDefinitions": [
+    "src/step-definitions/**/*.ts"
+  ]
+}

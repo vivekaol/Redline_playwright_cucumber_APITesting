@@ -1,0 +1,34 @@
+// This file ensures all step definitions are loaded in the correct order
+console.log('[Step Definitions] Starting to load step definitions...');
+import './common.steps';
+console.log('[Step Definitions] Loaded common.steps');
+import './login.steps';
+console.log('[Step Definitions] Loaded login.steps');
+import './corporates.steps';
+console.log('[Step Definitions] Loaded corporates.steps');
+import './users.steps';
+console.log('[Step Definitions] Loaded users.steps');
+import './franchises.steps';
+console.log('[Step Definitions] Loaded franchises.steps');
+import './firestations.steps';
+console.log('[Step Definitions] Loaded firestations.steps');
+import './meu.steps';
+console.log('[Step Definitions] Loaded meu.steps');
+import './roster.steps';
+console.log('[Step Definitions] Loaded roster.steps');
+import './gears.steps';
+console.log('[Step Definitions] Loaded gears.steps');
+import './gear-inspection.steps';
+console.log('[Step Definitions] Loaded gear-inspection.steps');
+import './manufacturer.steps';
+console.log('[Step Definitions] Loaded manufacturer.steps');
+import './leads.steps';
+console.log('[Step Definitions] Loaded leads.steps');
+import './equipment.steps';
+console.log('[Step Definitions] Loaded equipment.steps');
+import './roles.steps';
+console.log('[Step Definitions] Loaded roles.steps');
+import './analytics.steps';
+console.log('[Step Definitions] Loaded analytics.steps');
+console.log('[Step Definitions] All step definitions loaded successfully!');
+
